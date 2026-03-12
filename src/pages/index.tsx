@@ -10,6 +10,7 @@ const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
 });
+ let name: string = "Nipuna";
 
 export default function Home() {
   return (
@@ -46,6 +47,7 @@ export default function Home() {
             </a>{" "}
             center.
           </p>
+          <p>Was made by {name}</p>
         </div>
         <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
           <a
